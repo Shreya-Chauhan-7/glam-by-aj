@@ -1,0 +1,74 @@
+<div class="container">
+    <div class="card">
+        <div class="payment-details">
+            <h3>Payment Details</h3>
+            <p>Complete your purchase by providing your payment details.</p>
+        </div>
+        <link rel="stylesheet" href="payment.css">
+        <div class="input-text">
+            <input type="text" placeholder="abc@gmail.com" required>
+            <span>Email</span>
+        </div>
+        <div class="input-text">
+            <input type="text"  placeholder="0000 0000 0000 0000" data-slots="0" data-accept="\d" maxlength="16" required>
+            <span>Card Details</span>
+        </div>
+        <div class="input-text-cvv">
+            <input type="text" placeholder="ExpDate" data-slots="my" maxlength="4" required>
+            <!--<span>Card Details</span>-->
+        </div>
+         <div class="input-text-cvv cvv">
+            <input type="text" placeholder="CVV" data-slots="0" data-accept="\d" maxlength="3" required>
+            <!--<span>Card Details</span>-->
+        </div>
+        <div class="input-text">
+            <input type="text" placeholder="Username" required>
+            <span>Card Holder name</span>
+        </div>
+        <div class="billing">
+            
+            <div class="zip-state">
+                <div class="zip">
+                    <input type="text" placeholder="ZIP" maxlength="6" required>
+                </div>
+                <div class="state" required>
+                    <select>
+                           <option>Select City</option>
+                           <option>Mumbai</option>
+                           <option>Pune</option>
+                           <option>Amravati</option>
+                           <option>Aurangabad</option>
+                           <option>Solapur</option>
+                           <option>Kolhapur</option>
+                           <option>Nagpur</option>
+                           <option>Nanded</option>
+                           <option>Ulhasnagar</option>
+                    </select>
+                </div>
+                
+            </div>
+        </div>
+        
+        <div class="pay" required>
+            <button onclick="myFunction()">PAY</button>
+
+            <script>
+            function myFunction() {
+              alert("Payment Successful !! Thank You ! Visit Again !");
+              location.href = 'cart.php';
+            }
+            </script>
+        </div>
+        <div class="secure">
+            <i class="fa fa-lock"></i>
+            <p> Payments are secured and encrypted</p>
+        </div>
+        <div class="last"> 
+            <p>Powered by Glam By AJ</p>
+            <a href="#"> Terms </a>
+            <a href="#"> Privacy </a>
+        </div>
+        
+    </div>
+    
+</div>

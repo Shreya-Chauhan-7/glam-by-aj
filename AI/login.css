@@ -1,0 +1,44 @@
+body{   
+     background-color: #cbc0cd;
+}  
+#frm{  
+    border: solid gray 1px;  
+    width:25%;  
+    border-radius: 2px;  
+    margin: 120px auto;   
+    padding: 50px;  
+    box-shadow: 0 15px 20px #abb2b9;
+}  
+#btn{  
+    color: #fff;
+    background: #2d00e2;
+    border-radius: 9px;
+    padding: 4px 12px 5px 9px;
+    margin-left: 70%;
+    margin: 10px 34px 10px;
+    width: 66%;
+    border: 2px solid black;
+    padding: 15px 75px 35px;
+}
+
+h1{
+    margin: 15px 132px 17px 112px;
+    color: #fff;
+}
+
+p{
+    padding: 0%;
+    margin: 21px 8px 22px 35px;
+}
+
+p input{
+    height: 7%;
+    width: 89%;
+    border-radius: 8px;
+    font-size: unset;
+    font-family: auto;
+}
+
+h2{
+    margin: auto;
+}

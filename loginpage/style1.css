@@ -1,0 +1,156 @@
+/*
+Author: W3layout
+Author URL: http://w3layouts.com
+License: Creative Commons Attribution 3.0 Unported
+License URL: http://creativecommons.org/licenses/by/3.0/
+*/
+
+/*---------------------------*/
+
+* {
+    margin: 0;
+}
+
+/*---------------------------*/
+
+html, body{
+  	font-family: 'Roboto Condensed', sans-serif;
+    font-size: 100%;
+  	overflow-x: hidden;
+    display: inline;
+} 
+ul,label{
+	margin:0;
+	padding:0;
+}
+body a:hover{
+	text-decoration:none;
+}
+.main-content {
+    position: inherit;
+    display: inline;
+}
+/*-------HEADER SECTION------*/
+/* ----STICKY HEADER----*/
+.sticky-header{
+    position: fixed;
+    top: 0;
+    left:0px;
+    width: 100%;
+    z-index: 100;
+}
+.header-section {
+    background:#FFF;
+    box-shadow:  1px 1px 4px rgba(0, 0, 0, 0);
+}
+.cbp-spmenu {
+	position: fixed;
+}
+.cbp-spmenu-vertical {
+    width: 309px;
+    height: 100%;
+    top: 76px;
+    z-index: 1000;
+    background-color:#c717b9;
+	padding: 2em 0;
+}
+.cbp-spmenu-left {
+    left: 0;
+}
+.cbp-spmenu-left.cbp-spmenu-open {
+	left: -309px;
+}
+/* Push classes applied to the body */
+/* Transitions */
+.cbp-spmenu-push div#page-wrapper {
+    margin: 0 0 0 19.4em;
+	transition:.5s all;
+	-webkit-transition:.5s all;
+	-moz-transition:.5s all;
+}
+
+/*--//push-menu-css--*/
+/*--side-menu--*/
+.sidebar ul li{
+	 margin-bottom: 1em;
+}
+.sidebar ul li a {
+    color: #FFFFFF;
+    font-size: 1em;
+}
+.sidebar .arrow {
+    float: right;
+}
+i.nav_icon {
+    margin-right: 1em;
+	font-size: 1.1em;
+}
+/*--//side-menu--*/
+/* ----Logo----*/
+/* ----//Logo----*/
+/*start search*/
+.search-box {
+    float: left;
+    width: 34%;
+    margin: 1.2em 0 0 3em;
+	position: relative;
+    z-index: 1;
+    display: inline;
+}
+.sb-search-input {
+    outline: none;
+    background: #fff;
+    width: 100%;
+    margin: 0;
+    z-index: 10;
+    font-size: 0.9em;
+    color: rgba(122, 29, 94, 0.3);
+    padding: 0.5em 1em;
+	border: 2px solid rgba(122, 29, 94, 0.3);
+	font-family: 'Roboto Condensed', sans-serif;
+}
+.sb-search-input::-webkit-input-placeholder {
+	color:rgba(122, 29, 94, 0.3);
+}
+.sb-search-input:-moz-placeholder {
+	color: rgba(122, 29, 94, 0.3);
+}
+.sb-search-input::-moz-placeholder {
+	color: rgba(122, 29, 94, 0.3);
+}
+.sb-search-input:-ms-input-placeholder {
+	color: rgba(122, 29, 94, 0.3);
+}
+.widget {
+    width: 32%;
+    border: 1px solid #F5F1F1;
+    padding: 0px;
+    box-shadow: 0 -1px 3px rgba(0,0,0,.12),0 1px 2px rgba(0,0,0,.24);
+}
+.widget.states-mdl {
+    margin: 0 2%;
+}
+.stats-left {
+    float: left;
+    width: 70%;
+    background-color: #911d8d;
+	text-align: center;
+}
+.states-last .stats-left {
+    background-color: #931870;
+}
+/*--charts--*/
+.charts,.row {
+    margin: 1em 0 0;
+}
+.search-box {
+    width: 39%;
+}
+.header-left {
+    width: 100%;
+    float: none;
+}
+.search-box {
+    width: 40%;
+    margin: 1em 0 0 8em;
+}
